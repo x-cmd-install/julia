@@ -2,32 +2,32 @@ about:
   description: "The Julia Programming Language"
   license: MIT
   homepage: https://julialang.org/
-  head: e6220a1
+  head: 118de8d
   archived: false
   latestVersion: "v1.14.0-beta2"
   latestRelease: "v1.10.14"
   latestPrerelease: "v1.14.0-beta2"
-  collectedAt: 2026-12-02T19:42:45Z
+  collectedAt: 2026-12-03T23:16:28Z
 timeline:
   created: 2011-04-21
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-11-30
   lastRelease: 2026-11-21
   lastPrerelease: 2026-11-30
 popularity:
   star: 49320
   watcher: 897
-  fork: 5971
+  fork: 5972
   release: 215
   contributor: 1645
-  pullRequest: 36975
-  issue: 26678
+  pullRequest: 36986
+  issue: 26685
 language:
-  Julia: 19428559
-  C: 4812148
-  C++: 2514637
-  Tree-sitter Query: 429165
-  LLVM: 347770
+  Julia: 19440082
+  C: 4814425
+  C++: 2515458
+  Tree-sitter Query: 429693
+  LLVM: 352053
   Makefile: 297853
   Rust: 150043
   Scheme: 118991
@@ -39,85 +39,85 @@ language:
   Inno Setup: 7314
   DTrace: 1487
   GDB: 76
-totalBytes: 28278962
+totalBytes: 28298394
 recent:
   last30d:
-    since: 2026-11-02
-    release: 5
-    mergedPR: 437
-    openPR: 178
-    closedIssue: 48
-    openIssue: 95
-    commit: 610
+    since: 2026-11-03
+    release: 4
+    mergedPR: 428
+    openPR: 173
+    closedIssue: 46
+    openIssue: 98
+    commit: 621
   last60d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 9
-    mergedPR: 1030
-    openPR: 264
-    closedIssue: 184
-    openIssue: 211
-    commit: 1571
+    mergedPR: 1031
+    openPR: 257
+    closedIssue: 187
+    openIssue: 213
+    commit: 1582
   last90d:
-    since: 2026-09-03
-    release: 12
-    mergedPR: 1339
-    openPR: 315
-    closedIssue: 253
-    openIssue: 256
-    commit: 1981
+    since: 2026-09-04
+    release: 11
+    mergedPR: 1332
+    openPR: 310
+    closedIssue: 258
+    openIssue: 258
+    commit: 1992
   last180d:
-    since: 2026-06-05
+    since: 2026-06-06
     release: 16
-    mergedPR: 1903
-    openPR: 432
-    closedIssue: 359
-    openIssue: 336
-    commit: 3114
+    mergedPR: 1911
+    openPR: 425
+    closedIssue: 367
+    openIssue: 334
+    commit: 3125
   last360d:
-    since: 2025-12-07
+    since: 2025-12-08
     release: 27
-    mergedPR: 2847
-    openPR: 558
-    closedIssue: 607
-    openIssue: 450
-    commit: 4373
+    mergedPR: 2857
+    openPR: 554
+    closedIssue: 614
+    openIssue: 448
+    commit: 4384
   last720d:
-    since: 2024-12-12
+    since: 2024-12-13
     release: 46
-    mergedPR: 4600
-    openPR: 694
-    closedIssue: 1440
-    openIssue: 824
-    commit: 5567
+    mergedPR: 4609
+    openPR: 690
+    closedIssue: 1454
+    openIssue: 815
+    commit: 5573
 total:
   release: 215
-  mergedPR: 29316
-  openPR: 1108
-  closedIssue: 23380
-  openIssue: 3298
-  commit: 64646
+  mergedPR: 29326
+  openPR: 1103
+  closedIssue: 23409
+  openIssue: 3276
+  commit: 64656
 ---
 path: /home/runner/.x-repo/github.com/JuliaLang/julia
-collectedAt: 2026-12-02T19:44:15Z
+collectedAt: 2026-12-03T23:17:28Z
 loc:
   Julia:
-    code: 438197
-    comments: 47195
-    blanks: 46870
+    code: 438386
+    comments: 47193
+    blanks: 46880
     files: 951
   C:
-    code: 86446
-    comments: 12180
-    blanks: 8032
+    code: 86472
+    comments: 12185
+    blanks: 8035
     files: 128
   Cpp:
-    code: 43853
-    comments: 5900
+    code: 43871
+    comments: 5902
     blanks: 3593
     files: 51
   CHeader:
-    code: 19992
-    comments: 4759
+    code: 19997
+    comments: 4765
     blanks: 2816
     files: 90
   Toml:
@@ -136,15 +136,15 @@ loc:
     blanks: 0
     files: 3
   Scheme:
-    code: 5154
-    comments: 5016
+    code: 5165
+    comments: 4997
     blanks: 488
     files: 11
   LLVM:
-    code: 4462
-    comments: 2565
-    blanks: 926
-    files: 45
+    code: 4543
+    comments: 2589
+    blanks: 951
+    files: 46
   Rust:
     code: 3338
     comments: 231
@@ -236,10 +236,10 @@ loc:
     blanks: 0
     files: 4
 total:
-  code: 632074
-  comments: 122772
-  blanks: 79344
-  files: 1794
+  code: 632404
+  comments: 122788
+  blanks: 79382
+  files: 1795
 ---
 date: "2026-11-30"
 repo:
@@ -346,4 +346,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":444718779,"author":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOABkWpM4agd67","tag_name":"v1.13.4","target_commitish":"master","name":"v1.13.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-13T17:30:57Z","updated_at":"2026-11-13T20:47:43Z","published_at":"2026-11-13T20:43:32Z","assets":[{"id":745116613,"node_id":"RA_kwDOABkWpM4saZPF","name":"julia-1.13.4-full.tar.gz","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":601926936,"digest":"sha256:55bb4442c887a3e99f287b53c467fdd5e78e376344ea2a84865742d13a27d71c","download_count":1557,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:47:43Z"},{"id":745116619,"node_id":"RA_kwDOABkWpM4saZPL","name":"julia-1.13.4-full.tar.gz.asc","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":833,"digest":"sha256:69fbe046e6e5432c80e4cb7edc2c8fde3df563f557b085a5ae5d188be46136ca","download_count":131,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:43:34Z"},{"id":745116608,"node_id":"RA_kwDOABkWpM4saZPA","name":"julia-1.13.4.tar.gz","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15922060,"digest":"sha256:38cddf7585580acdef453986d399da48f3f742cca2b727598ee93e4a548d2c65","download_count":670,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:43:46Z"},{"id":745116617,"node_id":"RA_kwDOABkWpM4saZPJ","name":"julia-1.13.4.tar.gz.asc","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":833,"digest":"sha256:d69744df35aee72eaafbaeb5b197e296588fd2ebe35f6ad2c1e476b3b37ac336","download_count":97,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:43:34Z"}],"body":"Full change log: https://github.com/JuliaLang/julia/compare/v1.13.3...v1.13.4","reactions":{"total_count":5,"+1":1,"-1":0,"laugh":0,"hooray":4,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":444718779,"author":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOABkWpM4agd67","tag_name":"v1.13.4","target_commitish":"master","name":"v1.13.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-13T17:30:57Z","updated_at":"2026-11-13T20:47:43Z","published_at":"2026-11-13T20:43:32Z","assets":[{"id":745116613,"node_id":"RA_kwDOABkWpM4saZPF","name":"julia-1.13.4-full.tar.gz","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":601926936,"digest":"sha256:55bb4442c887a3e99f287b53c467fdd5e78e376344ea2a84865742d13a27d71c","download_count":1617,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:47:43Z"},{"id":745116619,"node_id":"RA_kwDOABkWpM4saZPL","name":"julia-1.13.4-full.tar.gz.asc","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":833,"digest":"sha256:69fbe046e6e5432c80e4cb7edc2c8fde3df563f557b085a5ae5d188be46136ca","download_count":134,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:43:34Z"},{"id":745116608,"node_id":"RA_kwDOABkWpM4saZPA","name":"julia-1.13.4.tar.gz","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15922060,"digest":"sha256:38cddf7585580acdef453986d399da48f3f742cca2b727598ee93e4a548d2c65","download_count":698,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:43:46Z"},{"id":745116617,"node_id":"RA_kwDOABkWpM4saZPJ","name":"julia-1.13.4.tar.gz.asc","label":"","uploader":{"login":"KristofferC","id":1282691,"node_id":"MDQ6VXNlcjEyODI2OTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":833,"digest":"sha256:d69744df35aee72eaafbaeb5b197e296588fd2ebe35f6ad2c1e476b3b37ac336","download_count":99,"created_at":"2026-11-13T20:43:34Z","updated_at":"2026-11-13T20:43:34Z"}],"body":"Full change log: https://github.com/JuliaLang/julia/compare/v1.13.3...v1.13.4","reactions":{"total_count":5,"+1":1,"-1":0,"laugh":0,"hooray":4,"confused":0,"heart":0,"rocket":0,"eyes":0}}

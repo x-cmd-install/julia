@@ -20,40 +20,63 @@
     - MIT
   categories:
     - Development
-- repo: wikidata
-  srcname: Q28974961
-  visiblename: Julia
-  version: 1.13.4
-  origversion: null
-  status: newest
-  summary: free software compiler and tools for the Julia programming language
-  licenses:
-    - Expat license
-- repo: nix_stable_25_05
-  srcname: julia_111
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: julia
+  binname: julia
   visiblename: julia
-  version: 1.11.6
+  version: 1.13.4
+  origversion: 2:1.13.4-1
+  status: newest
+  summary: High-level, high-performance, dynamic programming language
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: julia
+  binname: julia
+  visiblename: julia
+  version: 1.13.4
+  origversion: 2:1.13.4-1
+  status: newest
+  summary: High-level, high-performance, dynamic programming language
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: julia
+  binname: julia
+  visiblename: julia
+  version: 1.13.4
+  origversion: 2:1.13.4-1
+  status: newest
+  summary: High-level, high-performance, dynamic programming language
+  licenses:
+    - MIT
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: "1.4"
   origversion: null
-  status: outdated
-  summary: High-level performance-oriented dynamical language for technical computing
-  maintainers:
-    - nickcao@nichi.co
-    - josh@jniemela.dk
-    - tom@codedown.io
+  status: legacy
   licenses:
     - MIT
-- repo: aur
-  srcname: julia-beta-bin
-  binname: julia-beta-bin
-  visiblename: julia-beta-bin
-  version: 1.10.0.beta3
-  origversion: 1.10.0.beta3-1
-  status: outdated
-  summary: High-level, high-performance, dynamic programming language - official pre-release binaries
-  maintainers:
-    - shalokshalom@aur
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.4.2
+  origversion: null
+  status: legacy
   licenses:
     - MIT
+  categories:
+    - Development
+  vulnerable: true
 - repo: nix_stable_24_05
   srcname: julia
   visiblename: julia
@@ -67,6 +90,57 @@
     - tom@codedown.io
   licenses:
     - MIT
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.5.2
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: homebrew
+  srcname: julia
+  visiblename: julia
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: Fast, Dynamic Programming Language
+- repo: homebrew
+  srcname: julia
+  visiblename: julia
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Fast, Dynamic Programming Language
+- repo: nix_stable_24_05
+  srcname: julia-bin
+  visiblename: julia-bin
+  version: 1.10.3
+  origversion: null
+  status: outdated
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.8.2
+  origversion: null
+  status: outdated
+  licenses:
+    - MIT
+  categories:
+    - Development
 - repo: arch
   subrepo: extra
   srcname: julia
@@ -76,6 +150,18 @@
   origversion: 2:1.13.4-1
   status: newest
   summary: High-level, high-performance, dynamic programming language
+  licenses:
+    - MIT
+- repo: aur
+  srcname: julia-beta-bin
+  binname: julia-beta-bin
+  visiblename: julia-beta-bin
+  version: 1.10.0.beta3
+  origversion: 1.10.0.beta3-1
+  status: outdated
+  summary: High-level, high-performance, dynamic programming language - official pre-release binaries
+  maintainers:
+    - shalokshalom@aur
   licenses:
     - MIT
 - repo: aur
@@ -221,20 +307,6 @@
     - MIT and Apache-2.0-WITH-LLVM-exception
   categories:
     - Unspecified
-- repo: nix_stable_25_05
-  srcname: julia-bin
-  visiblename: julia-bin
-  version: 1.12.1
-  origversion: null
-  status: outdated
-  summary: High-level, high-performance, dynamic language for technical computing
-  maintainers:
-    - 7c6f434c@mail.ru
-    - nickcao@nichi.co
-    - contact@weijia.wang
-    - tom@codedown.io
-  licenses:
-    - GPL-2.0-or-later
 - repo: fedora_44
   subrepo: release
   srcname: julia
@@ -286,17 +358,6 @@
     - MIT and Apache-2.0 WITH LLVM-exception
   categories:
     - Unspecified
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 1.8.2
-  origversion: null
-  status: outdated
-  licenses:
-    - MIT
-  categories:
-    - Development
 - repo: fedora_rawhide
   subrepo: development
   srcname: julia
@@ -382,20 +443,6 @@
     - MIT
   categories:
     - dev-lang
-- repo: nix_stable_25_05
-  srcname: julia-lts
-  visiblename: julia-bin
-  version: 1.10.9
-  origversion: null
-  status: outdated
-  summary: High-level, high-performance, dynamic language for technical computing
-  maintainers:
-    - 7c6f434c@mail.ru
-    - nickcao@nichi.co
-    - contact@weijia.wang
-    - tom@codedown.io
-  licenses:
-    - GPL-2.0-or-later
 - repo: gentoo
   srcname: dev-lang/julia-bin
   visiblename: dev-lang/julia-bin
@@ -410,6 +457,18 @@
     - MIT
   categories:
     - dev-lang
+- repo: nix_stable_24_05
+  srcname: julia-lts
+  visiblename: julia-bin
+  version: 1.6.7
+  origversion: null
+  status: legacy
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
 - repo: gentoo
   srcname: dev-lang/julia-bin
   visiblename: dev-lang/julia-bin
@@ -460,20 +519,6 @@
   origversion: null
   status: outdated
   summary: High-performance dynamic language for technical computing
-- repo: homebrew
-  srcname: julia
-  visiblename: julia
-  version: 1.13.4
-  origversion: null
-  status: newest
-  summary: Fast, Dynamic Programming Language
-- repo: homebrew
-  srcname: julia
-  visiblename: julia
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Fast, Dynamic Programming Language
 - repo: liguros_stable
   srcname: dev-lang/julia-bin
   visiblename: dev-lang/julia-bin
@@ -487,19 +532,6 @@
     - MIT
   categories:
     - dev-lang
-- repo: nix_stable_25_05
-  srcname: julia_110
-  visiblename: julia
-  version: 1.10.9
-  origversion: null
-  status: outdated
-  summary: High-level performance-oriented dynamical language for technical computing
-  maintainers:
-    - nickcao@nichi.co
-    - josh@jniemela.dk
-    - tom@codedown.io
-  licenses:
-    - MIT
 - repo: liguros_stable
   srcname: dev-lang/julia-bin
   visiblename: dev-lang/julia-bin
@@ -513,6 +545,19 @@
     - MIT
   categories:
     - dev-lang
+- repo: nix_stable_24_05
+  srcname: julia_19
+  visiblename: julia
+  version: 1.9.4
+  origversion: null
+  status: legacy
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+  licenses:
+    - MIT
 - repo: liguros_stable
   srcname: dev-lang/julia-bin
   visiblename: dev-lang/julia-bin
@@ -754,78 +799,6 @@
     - MIT and LGPLv2+ and GPLv2+
   categories:
     - Development/Other
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: julia
-  binname: julia
-  visiblename: julia
-  version: 1.13.4
-  origversion: 2:1.13.4-1
-  status: newest
-  summary: High-level, high-performance, dynamic programming language
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: julia
-  binname: julia
-  visiblename: julia
-  version: 1.13.4
-  origversion: 2:1.13.4-1
-  status: newest
-  summary: High-level, high-performance, dynamic programming language
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: julia
-  binname: julia
-  visiblename: julia
-  version: 1.13.4
-  origversion: 2:1.13.4-1
-  status: newest
-  summary: High-level, high-performance, dynamic programming language
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: julia-bin
-  visiblename: julia-bin
-  version: 1.10.3
-  origversion: null
-  status: outdated
-  summary: High-level, high-performance, dynamic language for technical computing
-  maintainers:
-    - 7c6f434c@mail.ru
-    - nickcao@nichi.co
-    - contact@weijia.wang
-    - tom@codedown.io
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_05
-  srcname: julia-lts
-  visiblename: julia-bin
-  version: 1.6.7
-  origversion: null
-  status: legacy
-  summary: High-level, high-performance, dynamic language for technical computing
-  maintainers:
-    - 7c6f434c@mail.ru
-    - tom@codedown.io
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_05
-  srcname: julia_19
-  visiblename: julia
-  version: 1.9.4
-  origversion: null
-  status: legacy
-  summary: High-level performance-oriented dynamical language for technical computing
-  maintainers:
-    - nickcao@nichi.co
-    - josh@jniemela.dk
-    - tom@codedown.io
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: julia_19-bin
   visiblename: julia-bin
@@ -925,6 +898,60 @@
   srcname: julia
   visiblename: julia
   version: 1.12.1
+  origversion: null
+  status: outdated
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: julia-bin
+  visiblename: julia-bin
+  version: 1.12.1
+  origversion: null
+  status: outdated
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: julia-lts
+  visiblename: julia-bin
+  version: 1.10.9
+  origversion: null
+  status: outdated
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: julia_110
+  visiblename: julia
+  version: 1.10.9
+  origversion: null
+  status: outdated
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: julia_111
+  visiblename: julia
+  version: 1.11.6
   origversion: null
   status: outdated
   summary: High-level performance-oriented dynamical language for technical computing
@@ -1073,17 +1100,6 @@
     - taranarmo@gmail.com
   licenses:
     - MIT
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 1.8.2
-  origversion: null
-  status: outdated
-  licenses:
-    - MIT
-  categories:
-    - Development
 - repo: nix_stable_26_05
   srcname: julia-bin
   visiblename: julia-bin
@@ -1228,6 +1244,213 @@
   srcname: julia_111-bin
   visiblename: julia-bin
   version: 1.11.9
+  origversion: null
+  status: legacy
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: julia
+  visiblename: julia
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+    - taranarmo@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: julia-bin
+  visiblename: julia-bin
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 1.8.2
+  origversion: null
+  status: outdated
+  licenses:
+    - MIT
+  categories:
+    - Development
+- repo: nix_stable_26_11
+  srcname: julia-stable
+  visiblename: julia
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+    - taranarmo@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: julia-stable-bin
+  visiblename: julia-bin
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: julia_113
+  visiblename: julia
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+    - taranarmo@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: julia_113-bin
+  visiblename: julia-bin
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: julia-lts
+  visiblename: julia-bin
+  version: 1.10.12
+  origversion: null
+  status: outdated
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: julia-lts-bin
+  visiblename: julia-bin
+  version: 1.10.12
+  origversion: null
+  status: outdated
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: julia_110
+  visiblename: julia
+  version: 1.10.12
+  origversion: null
+  status: outdated
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+    - taranarmo@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: julia_110-bin
+  visiblename: julia-bin
+  version: 1.10.12
+  origversion: null
+  status: outdated
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: julia_111
+  visiblename: julia
+  version: 1.11.9
+  origversion: null
+  status: legacy
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+    - taranarmo@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: julia_111-bin
+  visiblename: julia-bin
+  version: 1.11.9
+  origversion: null
+  status: legacy
+  summary: High-level, high-performance, dynamic language for technical computing
+  maintainers:
+    - 7c6f434c@mail.ru
+    - nickcao@nichi.co
+    - contact@weijia.wang
+    - tom@codedown.io
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_11
+  srcname: julia_112
+  visiblename: julia
+  version: 1.12.7
+  origversion: null
+  status: legacy
+  summary: High-level performance-oriented dynamical language for technical computing
+  maintainers:
+    - nickcao@nichi.co
+    - josh@jniemela.dk
+    - tom@codedown.io
+    - taranarmo@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: julia_112-bin
+  visiblename: julia-bin
+  version: 1.12.7
   origversion: null
   status: legacy
   summary: High-level, high-performance, dynamic language for technical computing
@@ -1654,17 +1877,6 @@
     - BSD-3-Clause AND GPL-2.0-or-later AND MIT AND Zlib
   categories:
     - Development/Languages/Other
-- repo: parabola
-  subrepo: extra
-  srcname: julia
-  binname: julia
-  visiblename: julia
-  version: 1.13.3
-  origversion: 2:1.13.3-1
-  status: outdated
-  summary: High-level, high-performance, dynamic programming language
-  licenses:
-    - MIT
 - repo: scoop
   subrepo: main
   binname: julia
@@ -1727,6 +1939,39 @@
   summary: High-level, high-performance dynamic language for technical computing
   maintainers:
     - termux-user-repository@github
+- repo: wikidata
+  srcname: Q28974961
+  visiblename: Julia
+  version: 1.13.4
+  origversion: null
+  status: newest
+  summary: free software compiler and tools for the Julia programming language
+  licenses:
+    - Expat license
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: "1.2"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: "1.3"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
 - repo: npackd_stable
   srcname: julia64
   binname: julia64
@@ -1740,10 +1985,10 @@
     - Development
   vulnerable: true
 - repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: "1"
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 0.6.4
   origversion: null
   status: legacy
   licenses:
@@ -1755,7 +2000,127 @@
   srcname: julia
   binname: julia
   visiblename: Julia
-  version: 1.0.1
+  version: 0.6.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 0.6.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 1.5.4
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: "1.6"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: "1.6"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.6.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 1.6.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.6.2
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 1.6.2
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.6.3
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 1.6.3
   origversion: null
   status: legacy
   licenses:
@@ -1776,6 +2141,66 @@
     - Development
   vulnerable: true
 - repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.0.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 0.6.4
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: "1"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: "1"
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 1.1.1
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
   srcname: julia64
   binname: julia64
   visiblename: Julia 64 bit
@@ -1863,42 +2288,6 @@
   srcname: julia
   binname: julia
   visiblename: Julia
-  version: 1.1.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 1.1.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: "1.2"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
   version: "1.2"
   origversion: null
   status: legacy
@@ -1911,7 +2300,7 @@
   srcname: julia
   binname: julia
   visiblename: Julia
-  version: "1.3"
+  version: 1.1.1
   origversion: null
   status: legacy
   licenses:
@@ -1924,18 +2313,6 @@
   binname: julia64
   visiblename: Julia 64 bit
   version: "1.3"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 0.6.3
   origversion: null
   status: legacy
   licenses:
@@ -1980,30 +2357,6 @@
     - Development
   vulnerable: true
 - repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: "1.5"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: "1.4"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
   srcname: julia
   binname: julia
   visiblename: Julia
@@ -2020,18 +2373,6 @@
   binname: julia64
   visiblename: Julia 64 bit
   version: 1.4.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 1.4.2
   origversion: null
   status: legacy
   licenses:
@@ -2064,70 +2405,10 @@
     - Development
   vulnerable: true
 - repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 1.5.2
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
   srcname: julia64
   binname: julia64
   visiblename: Julia 64 bit
-  version: 1.5.2
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 1.5.3
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 1.5.3
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 0.6.2
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 0.6.2
+  version: "1.5"
   origversion: null
   status: legacy
   licenses:
@@ -2179,6 +2460,30 @@
   categories:
     - misc
   vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 1.5.2
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia
+  binname: julia
+  visiblename: Julia
+  version: 1.5.3
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
 - repo: haikuports_master
   srcname: dev-lang/julia
   visiblename: dev-lang/julia
@@ -2189,22 +2494,10 @@
     - dev-lang
   vulnerable: true
 - repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 0.6.4
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
   srcname: julia64
   binname: julia64
   visiblename: Julia 64 bit
-  version: 0.6.4
+  version: 1.5.3
   origversion: null
   status: legacy
   licenses:
@@ -2216,7 +2509,19 @@
   srcname: julia
   binname: julia
   visiblename: Julia
-  version: "1"
+  version: 0.6.2
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: julia64
+  binname: julia64
+  visiblename: Julia 64 bit
+  version: 0.6.2
   origversion: null
   status: legacy
   licenses:
@@ -2228,127 +2533,7 @@
   srcname: julia
   binname: julia
   visiblename: Julia
-  version: 0.6.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 0.6.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 1.5.4
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: "1.6"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: "1.6"
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 1.6.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 1.6.1
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 1.6.2
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 1.6.2
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia
-  binname: julia
-  visiblename: Julia
-  version: 1.6.3
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: julia64
-  binname: julia64
-  visiblename: Julia 64 bit
-  version: 1.6.3
+  version: 0.6.3
   origversion: null
   status: legacy
   licenses:
