@@ -14,14 +14,14 @@ x install julia
 
 ## Code insight
 
-Total: **629,090** lines of code across **1386** files in the top 5 languages.
+Total: **629,420** lines of code across **1386** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Julia | 438,197 | 47,195 | 46,870 | 951 |
-| C | 86,446 | 12,180 | 8,032 | 128 |
-| Cpp | 43,853 | 5,900 | 3,593 | 51 |
-| CHeader | 19,992 | 4,759 | 2,816 | 90 |
+| Julia | 438,386 | 47,193 | 46,880 | 951 |
+| C | 86,472 | 12,185 | 8,035 | 128 |
+| Cpp | 43,871 | 5,902 | 3,593 | 51 |
+| CHeader | 19,997 | 4,765 | 2,816 | 90 |
 | Toml | 6,943 | 59 | 758 | 166 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.14.0-beta2` (2026-11-21)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 49,320 · **Forks**: 5,971 · **Open issues**: 26,678 · **Contributors**: 1,645
+- **Stars**: 49,320 · **Forks**: 5,972 · **Open issues**: 26,685 · **Contributors**: 1,645
 
 ## Totals (cumulative)
 
-- **Releases**: 215 · **Merged PRs**: 29316 · **Open PRs**: 1108 · **Closed issues**: 23380 · **Open issues**: 3298 · **Commits**: 64646
+- **Releases**: 215 · **Merged PRs**: 29326 · **Open PRs**: 1103 · **Closed issues**: 23409 · **Open issues**: 3276 · **Commits**: 64656
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 5 | 437 | 178 | 48 | 95 | 610 |
-| last60d | 2026-10-03 | 9 | 1030 | 264 | 184 | 211 | 1571 |
-| 90d | 2026-09-03 | 12 | 1339 | 315 | 253 | 256 | 1981 |
-| last180d | 2026-06-05 | 16 | 1903 | 432 | 359 | 336 | 3114 |
-| 360d | 2025-12-07 | 27 | 2847 | 558 | 607 | 450 | 4373 |
-| last720d | 2024-12-12 | 46 | 4600 | 694 | 1440 | 824 | 5567 |
+| 30d | 2026-11-03 | 4 | 428 | 173 | 46 | 98 | 621 |
+| last60d | 2026-10-04 | 9 | 1031 | 257 | 187 | 213 | 1582 |
+| 90d | 2026-09-04 | 11 | 1332 | 310 | 258 | 258 | 1992 |
+| last180d | 2026-06-06 | 16 | 1911 | 425 | 367 | 334 | 3125 |
+| 360d | 2025-12-08 | 27 | 2857 | 554 | 614 | 448 | 4384 |
+| last720d | 2024-12-13 | 46 | 4609 | 690 | 1454 | 815 | 5573 |
 
 ## Release assets
 
@@ -76,7 +76,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **191** distros on [repology.org](https://repology.org/project/julia). **22** are ✅ on the latest upstream release, **75** are ⚠️ on an older version.
+Reported by **204** distros on [repology.org](https://repology.org/project/julia). **28** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -94,4 +94,4 @@ Install metadata for julia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T19:44:34Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T23:17:37Z._
