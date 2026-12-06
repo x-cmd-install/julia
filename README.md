@@ -14,14 +14,14 @@ x install julia
 
 ## Code insight
 
-Total: **629,471** lines of code across **1386** files in the top 5 languages.
+Total: **630,077** lines of code across **1387** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Julia | 438,478 | 47,204 | 46,884 | 951 |
-| C | 86,431 | 12,189 | 8,031 | 128 |
-| Cpp | 43,871 | 5,902 | 3,593 | 51 |
-| CHeader | 19,997 | 4,765 | 2,816 | 90 |
+| Julia | 438,997 | 47,311 | 46,920 | 952 |
+| C | 86,523 | 12,198 | 8,039 | 128 |
+| Cpp | 43,868 | 5,907 | 3,593 | 51 |
+| CHeader | 20,001 | 4,766 | 2,816 | 90 |
 | Toml | 6,943 | 59 | 758 | 166 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.14.0-beta2` (2026-11-21)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 49,321 · **Forks**: 5,974 · **Open issues**: 26,689 · **Contributors**: 1,645
+- **Stars**: 49,326 · **Forks**: 5,975 · **Open issues**: 26,691 · **Contributors**: 1,645
 
 ## Totals (cumulative)
 
-- **Releases**: 215 · **Merged PRs**: 29341 · **Open PRs**: 1108 · **Closed issues**: 23413 · **Open issues**: 3276 · **Commits**: 64660
+- **Releases**: 215 · **Merged PRs**: 29347 · **Open PRs**: 1112 · **Closed issues**: 23414 · **Open issues**: 3277 · **Commits**: 64666
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 407 | 170 | 43 | 94 | 626 |
-| last60d | 2026-10-06 | 9 | 1004 | 260 | 189 | 211 | 1587 |
-| 90d | 2026-09-06 | 11 | 1341 | 312 | 260 | 259 | 1997 |
-| last180d | 2026-06-08 | 16 | 1920 | 429 | 368 | 334 | 3130 |
-| 360d | 2025-12-10 | 27 | 2865 | 559 | 611 | 447 | 4389 |
-| last720d | 2024-12-15 | 46 | 4609 | 695 | 1455 | 814 | 5571 |
+| 30d | 2026-11-06 | 4 | 395 | 164 | 40 | 93 | 409 |
+| last60d | 2026-10-07 | 9 | 984 | 264 | 190 | 212 | 1454 |
+| 90d | 2026-09-07 | 11 | 1333 | 312 | 258 | 258 | 1923 |
+| last180d | 2026-06-09 | 16 | 1922 | 433 | 366 | 333 | 3058 |
+| 360d | 2025-12-11 | 27 | 2868 | 563 | 612 | 447 | 4370 |
+| last720d | 2024-12-16 | 46 | 4610 | 699 | 1456 | 815 | 5570 |
 
 ## Release assets
 
@@ -74,17 +74,6 @@ Lowest-scoring checks:
 | [julia-1.13.4.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4.tar.gz) | 15.2 MiB | `native/unknown` |
 | [julia-1.13.4.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4.tar.gz.asc) | 833 B | `other` |
 
-## Distribution status
-
-Reported by **204** distros on [repology.org](https://repology.org/project/julia). **28** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.13.4` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `1.13.4` | ✅ latest |
-| Nix unstable | `1.10.14` | 🪦 legacy |
-
 ## Improve this data
 
 Install metadata for julia lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `julia` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +83,4 @@ Install metadata for julia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T05:40:19Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T05:21:44Z._
