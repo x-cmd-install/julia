@@ -14,14 +14,14 @@ x install julia
 
 ## Code insight
 
-Total: **632,314** lines of code across **1389** files in the top 5 languages.
+Total: **632,710** lines of code across **1389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Julia | 440,852 | 47,477 | 47,016 | 953 |
-| C | 86,808 | 12,261 | 8,056 | 128 |
-| Cpp | 43,945 | 5,951 | 3,604 | 51 |
-| CHeader | 20,011 | 4,771 | 2,817 | 90 |
+| Julia | 441,471 | 47,572 | 47,063 | 953 |
+| C | 86,427 | 12,137 | 8,045 | 128 |
+| Cpp | 43,943 | 5,956 | 3,604 | 51 |
+| CHeader | 20,034 | 4,781 | 2,821 | 90 |
 | Toml | 6,944 | 59 | 756 | 167 |
 
 ## OpenSSF Scorecard
@@ -42,48 +42,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.14.0-beta2` (2026-11-21)
-- **Last commit**: 2026-12-10
+- **Latest**: `v1.13.5` (2026-12-10)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 49,332 · **Forks**: 5,978 · **Open issues**: 26,723 · **Contributors**: 1,645
+- **Stars**: 49,335 · **Forks**: 5,958 · **Open issues**: 26,734 · **Contributors**: 1,646
 
 ## Totals (cumulative)
 
-- **Releases**: 215 · **Merged PRs**: 29414 · **Open PRs**: 1099 · **Closed issues**: 23450 · **Open issues**: 3273 · **Commits**: 64758
+- **Releases**: 216 · **Merged PRs**: 29445 · **Open PRs**: 1101 · **Closed issues**: 23465 · **Open issues**: 3269 · **Commits**: 64793
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 4 | 377 | 150 | 47 | 85 | 498 |
-| last60d | 2026-10-11 | 9 | 995 | 255 | 201 | 204 | 1561 |
-| 90d | 2026-09-11 | 10 | 1365 | 303 | 268 | 247 | 2030 |
-| last180d | 2026-06-13 | 16 | 1963 | 423 | 384 | 323 | 3165 |
-| 360d | 2025-12-15 | 27 | 2919 | 560 | 636 | 442 | 4477 |
-| last720d | 2024-12-20 | 46 | 4661 | 690 | 1476 | 812 | 5640 |
+| 30d | 2026-11-12 | 5 | 364 | 153 | 52 | 79 | 534 |
+| last60d | 2026-10-13 | 10 | 994 | 256 | 199 | 203 | 1601 |
+| 90d | 2026-09-13 | 11 | 1387 | 307 | 272 | 248 | 2070 |
+| last180d | 2026-06-15 | 17 | 1982 | 423 | 390 | 320 | 3205 |
+| 360d | 2025-12-17 | 26 | 2938 | 561 | 642 | 440 | 4517 |
+| last720d | 2024-12-22 | 47 | 4685 | 692 | 1487 | 808 | 5663 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [julia-1.13.4-full.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4-full.tar.gz) | 574.0 MiB | `native/unknown` |
-| [julia-1.13.4-full.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4-full.tar.gz.asc) | 833 B | `other` |
-| [julia-1.13.4.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4.tar.gz) | 15.2 MiB | `native/unknown` |
-| [julia-1.13.4.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4.tar.gz.asc) | 833 B | `other` |
-
-## Distribution status
-
-Reported by **205** distros on [repology.org](https://repology.org/project/julia). **28** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.13.4` | ✅ latest |
-| Homebrew | `1.13.4` | ✅ latest |
-| Fedora rawhide | `1.13.4` | ✅ latest |
-| Nix unstable | `1.13.4` | ✅ latest |
+| [julia-1.13.5-full.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz) | 574.4 MiB | `native/unknown` |
+| [julia-1.13.5-full.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz.asc) | 833 B | `other` |
+| [julia-1.13.5.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5.tar.gz) | 15.2 MiB | `native/unknown` |
+| [julia-1.13.5.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5.tar.gz.asc) | 833 B | `other` |
 
 ## Improve this data
 
@@ -94,4 +83,4 @@ Install metadata for julia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T12:32:42Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:20:59Z._
