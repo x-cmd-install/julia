@@ -14,11 +14,11 @@ x install julia
 
 ## Code insight
 
-Total: **632,710** lines of code across **1389** files in the top 5 languages.
+Total: **632,711** lines of code across **1389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Julia | 441,471 | 47,572 | 47,063 | 953 |
+| Julia | 441,472 | 47,573 | 47,063 | 953 |
 | C | 86,427 | 12,137 | 8,045 | 128 |
 | Cpp | 43,943 | 5,956 | 3,604 | 51 |
 | CHeader | 20,034 | 4,781 | 2,821 | 90 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 49,335 · **Forks**: 5,958 · **Open issues**: 26,734 · **Contributors**: 1,646
+- **Stars**: 49,336 · **Forks**: 5,957 · **Open issues**: 26,736 · **Contributors**: 1,646
 
 ## Totals (cumulative)
 
-- **Releases**: 216 · **Merged PRs**: 29445 · **Open PRs**: 1101 · **Closed issues**: 23465 · **Open issues**: 3269 · **Commits**: 64793
+- **Releases**: 216 · **Merged PRs**: 29446 · **Open PRs**: 1108 · **Closed issues**: 23465 · **Open issues**: 3271 · **Commits**: 64794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 5 | 364 | 153 | 52 | 79 | 534 |
-| last60d | 2026-10-13 | 10 | 994 | 256 | 199 | 203 | 1601 |
-| 90d | 2026-09-13 | 11 | 1387 | 307 | 272 | 248 | 2070 |
-| last180d | 2026-06-15 | 17 | 1982 | 423 | 390 | 320 | 3205 |
-| 360d | 2025-12-17 | 26 | 2938 | 561 | 642 | 440 | 4517 |
-| last720d | 2024-12-22 | 47 | 4685 | 692 | 1487 | 808 | 5663 |
+| 30d | 2026-11-13 | 5 | 351 | 156 | 52 | 78 | 415 |
+| last60d | 2026-10-14 | 10 | 977 | 261 | 195 | 204 | 1387 |
+| 90d | 2026-09-14 | 11 | 1373 | 312 | 271 | 249 | 1961 |
+| last180d | 2026-06-16 | 17 | 1975 | 430 | 388 | 320 | 3129 |
+| 360d | 2025-12-18 | 26 | 2934 | 566 | 641 | 440 | 4485 |
+| last720d | 2024-12-23 | 47 | 4682 | 699 | 1485 | 810 | 5655 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for julia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:20:59Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:14:05Z._
