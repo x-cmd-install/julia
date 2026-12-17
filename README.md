@@ -14,14 +14,14 @@ x install julia
 
 ## Code insight
 
-Total: **633,437** lines of code across **1389** files in the top 5 languages.
+Total: **633,572** lines of code across **1390** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Julia | 442,015 | 47,581 | 47,099 | 953 |
-| C | 86,457 | 12,172 | 8,046 | 128 |
-| Cpp | 43,993 | 5,972 | 3,606 | 51 |
-| CHeader | 20,074 | 4,791 | 2,822 | 90 |
+| Julia | 442,148 | 47,600 | 47,109 | 954 |
+| C | 86,426 | 12,171 | 8,056 | 128 |
+| Cpp | 44,020 | 5,970 | 3,609 | 51 |
+| CHeader | 20,082 | 4,794 | 2,823 | 90 |
 | Toml | 6,945 | 59 | 756 | 167 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.13.5` (2026-12-10)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 49,334 · **Forks**: 5,944 · **Open issues**: 26,769 · **Contributors**: 1,650
+- **Stars**: 49,333 · **Forks**: 5,935 · **Open issues**: 26,771 · **Contributors**: 1,650
 
 ## Totals (cumulative)
 
-- **Releases**: 216 · **Merged PRs**: 29478 · **Open PRs**: 1113 · **Closed issues**: 23482 · **Open issues**: 3287 · **Commits**: 64835
+- **Releases**: 216 · **Merged PRs**: 29488 · **Open PRs**: 1112 · **Closed issues**: 23483 · **Open issues**: 3288 · **Commits**: 64847
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 352 | 156 | 61 | 87 | 462 |
-| last60d | 2026-10-17 | 9 | 957 | 267 | 200 | 217 | 1434 |
-| 90d | 2026-09-17 | 11 | 1353 | 315 | 270 | 262 | 2008 |
-| last180d | 2026-06-19 | 17 | 1981 | 435 | 402 | 335 | 3176 |
-| 360d | 2025-12-21 | 26 | 2955 | 569 | 653 | 455 | 4532 |
-| last720d | 2024-12-26 | 47 | 4708 | 704 | 1500 | 825 | 5690 |
+| 30d | 2026-11-17 | 3 | 349 | 152 | 61 | 86 | 475 |
+| last60d | 2026-10-18 | 9 | 962 | 267 | 195 | 217 | 1447 |
+| 90d | 2026-09-18 | 11 | 1355 | 316 | 267 | 263 | 2021 |
+| last180d | 2026-06-20 | 17 | 1990 | 435 | 402 | 335 | 3189 |
+| 360d | 2025-12-22 | 26 | 2961 | 569 | 651 | 455 | 4545 |
+| last720d | 2024-12-27 | 47 | 4715 | 704 | 1498 | 826 | 5702 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for julia lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T10:51:59Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:18:31Z._
