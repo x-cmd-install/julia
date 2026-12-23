@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 602317977,
       "digest": "sha256:bb3b574b1641c2889600863ee0182c31d2888eec27901471725090f08b1fd98e",
-      "download_count": 903,
+      "download_count": 988,
       "created_at": "2026-12-10T12:36:40Z",
       "updated_at": "2026-12-10T12:37:29Z",
       "browser_download_url": "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:5fc6246ba66c895712d18eaf2ae036b95d3d976546824635e9029cb4e551f7c1",
-      "download_count": 133,
+      "download_count": 136,
       "created_at": "2026-12-10T12:36:40Z",
       "updated_at": "2026-12-10T12:36:40Z",
       "browser_download_url": "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 15971355,
       "digest": "sha256:51581d406aa4fa05f65f2abc81dcc474fb11af4833c09ed6a9f1a2cfa8b06916",
-      "download_count": 197,
+      "download_count": 209,
       "created_at": "2026-12-10T12:36:40Z",
       "updated_at": "2026-12-10T12:36:44Z",
       "browser_download_url": "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:05e75d69bfb822a017cbbcd95321b78bf7c417966a429b55810fe8fc87a62104",
-      "download_count": 89,
+      "download_count": 90,
       "created_at": "2026-12-10T12:36:40Z",
       "updated_at": "2026-12-10T12:36:40Z",
       "browser_download_url": "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5.tar.gz.asc"
