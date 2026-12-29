@@ -14,14 +14,14 @@ x install julia
 
 ## 代码洞察
 
-合计: **639,206** 行代码（覆盖前 5 种语言、共 **1393** 个文件）。
+合计: **639,725** 行代码（覆盖前 5 种语言、共 **1393** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Julia | 446,078 | 48,121 | 47,374 | 956 |
-| C | 87,260 | 12,387 | 8,217 | 129 |
-| Cpp | 44,356 | 6,029 | 3,631 | 51 |
-| CHeader | 20,249 | 4,841 | 2,829 | 90 |
+| Julia | 446,416 | 48,180 | 47,396 | 956 |
+| C | 87,404 | 12,410 | 8,234 | 129 |
+| Cpp | 44,385 | 6,033 | 3,632 | 51 |
+| CHeader | 20,257 | 4,850 | 2,829 | 90 |
 | Toml | 7,071 | 59 | 791 | 167 |
 
 ## OpenSSF Scorecard 评分
@@ -42,37 +42,48 @@ x install julia
 
 ## 发布
 
-- **最新版本**: `v1.14.0-rc2` (2026-12-10)
-- **最近提交**: 2026-12-28
+- **最新版本**: `v1.13.6` (2026-12-28)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 49,352 · **Fork**: 5,934 · **开放 issue**: 26,845 · **贡献者**: 1,656
+- **Star**: 49,353 · **Fork**: 5,935 · **开放 issue**: 26,853 · **贡献者**: 1,656
 
 ## 累计统计
 
-- **发布数**: 218 · **已合并 PR**: 29679 · **开放 PR**: 1198 · **已关闭 issue**: 23855 · **开放 issue**: 2990 · **提交数**: 65073
+- **发布数**: 219 · **已合并 PR**: 29724 · **开放 PR**: 1205 · **已关闭 issue**: 23856 · **开放 issue**: 2997 · **提交数**: 65121
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 357 | 211 | 88 | 90 | 417 |
-| last60d | 2026-10-29 | 8 | 863 | 323 | 161 | 163 | 1165 |
-| 90d | 2026-09-29 | 12 | 1413 | 394 | 316 | 254 | 2072 |
-| last180d | 2026-07-01 | 19 | 2144 | 523 | 474 | 329 | 3323 |
-| 360d | 2026-01-02 | 28 | 3105 | 650 | 744 | 430 | 4679 |
-| last720d | 2025-01-07 | 49 | 4863 | 788 | 1645 | 742 | 5878 |
+| 30d | 2026-11-29 | 5 | 396 | 218 | 89 | 96 | 467 |
+| last60d | 2026-10-30 | 9 | 893 | 326 | 160 | 166 | 1215 |
+| 90d | 2026-09-30 | 13 | 1448 | 401 | 316 | 260 | 2122 |
+| last180d | 2026-07-02 | 20 | 2185 | 529 | 474 | 336 | 3373 |
+| 360d | 2026-01-03 | 29 | 3147 | 657 | 745 | 437 | 4729 |
+| last720d | 2025-01-08 | 50 | 4898 | 795 | 1641 | 749 | 5920 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [julia-1.13.5-full.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz) | 574.4 MiB | `native/unknown` |
-| [julia-1.13.5-full.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz.asc) | 833 B | `other` |
-| [julia-1.13.5.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5.tar.gz) | 15.2 MiB | `native/unknown` |
-| [julia-1.13.5.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5.tar.gz.asc) | 833 B | `other` |
+| [julia-1.13.6-full.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.6/julia-1.13.6-full.tar.gz) | 575.6 MiB | `native/unknown` |
+| [julia-1.13.6-full.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.6/julia-1.13.6-full.tar.gz.asc) | 833 B | `other` |
+| [julia-1.13.6.tar.gz](https://github.com/JuliaLang/julia/releases/download/v1.13.6/julia-1.13.6.tar.gz) | 15.2 MiB | `native/unknown` |
+| [julia-1.13.6.tar.gz.asc](https://github.com/JuliaLang/julia/releases/download/v1.13.6/julia-1.13.6.tar.gz.asc) | 833 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/julia) 上共有 **208** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**106** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.13.5` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `1.13.4` | ⚠️ outdated |
+| Nix unstable | `1.13.4` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -83,4 +94,4 @@ julia 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T04:18:36Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T05:36:17Z._
